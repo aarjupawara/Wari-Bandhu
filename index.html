@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>वारी बंधू</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+    <div class="hero-image-section">
+        <div class="hero-content"></div>
+        <img src="images/temple.jpg" class="hero-main-img">
+        <div class="hero-text">
+            <h1>पंढरपूरची वाट</h1>
+            <p>विठुरायाच्या दर्शनाला!</p>
+        </div>
+    </div>
+
+    <br><br>
+    <header><h1>पंढरपूरच्या  वाटेवर चाललो, विठ्ठलाच्या दर्शनाला! </h1></header>
+
+    <div class="container">
+        <div class="text-box">
+            <h3>"विठ्ठल माझा, तुझ्या चरणी साऱ्या भक्तांचे मान, <br>
+            तुजवीणा हे जीवन, काही नाही ओळख मान।"</h3>
+        
+
+        <!-- ✅ Toggle Button and Translation -->
+        <input type="checkbox" id="toggleTranslation" class="toggle-checkbox">
+        <label for="toggleTranslation" class="toggle-label">Translate to English</label>
+
+
+        <div class="translation-box">
+            <strong>Translation:</strong>
+            <p>
+                "Vitthala, my Lord, at Your feet lie the pride of all devotees.<br>
+                 Without You, this life has no true identity or worth."
+            </p>
+        </div>
+        </div>
+
+
+
+        <div class="slider-wrapper">
+            <div class="slider">
+                <input type="radio" name="radio-btn" id="img-1" checked />
+                <input type="radio" name="radio-btn" id="img-2" />
+                <input type="radio" name="radio-btn" id="img-3" />
+                
+                <div class="slides">
+                    <div class="slide first">
+                        <img src="images/dev2.jpg" />
+                    </div>
+                    
+                    <div class="slide">
+                        <img src="images/wari1.jpg" />
+                    </div>
+                    
+                    <div class="slide">
+                        <img src="images/pic2.jpg" />
+                    </div>
+                    
+                    <!-- Automatic Navigation -->
+                    <div class="auto-nav">
+                        <div class="auto-btn1"></div>
+                        <div class="auto-btn2"></div>
+                        <div class="auto-btn3"></div>
+                        <!-- <div class="auto-btn4"></div>
+                        <div class="auto-btn5"></div> -->
+
+                    </div>
+                </div>
+                
+                <!-- Manual Navigation -->
+                <div class="manual-nav">
+                    <label for="img-1" class="manual-btn"></label>
+                    <label for="img-2" class="manual-btn"></label>
+                    <label for="img-3" class="manual-btn"></label>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <br><br><br><br>
+
+    
+
+    <!-- Translate Navbar Button -->
+    <div class="translate-nav-btn">
+        <button onclick="toggleNavbarLang()">Translate Navbar</button>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <ul>
+            <li><a href="info.html" data-marathi="पालखीची माहिती" data-english="Palkhi Information">पालखीची माहिती</a></li>
+            <li><a href="santwanis.html" data-marathi="संतवाणी" data-english="Santwanis">संतवाणी</a></li>
+        </ul>
+    </nav>
+    <br><br><br><br>
+
+    <!-- Gallery Section -->
+    <div class="photo-gallery">
+        <div class="gallery-card">
+            <img src="images/P25.JPG" alt="">
+        </div>
+        
+        <div class="gallery-card">
+            <img src="images/palkhi.jpg" alt="">
+        </div>
+        
+        <div class="gallery-card">
+            <img src="images/mandir.jpg" alt="">
+        </div>
+        
+        <div class="gallery-card">
+            <img src="images/pic3.jpg" alt="">
+        </div>
+        
+        <div class="gallery-card">
+            <img src="images/timetable_main.jgp.jpg" alt="French bulldog">
+        </div>
+        
+        <div class="gallery-card">
+            <img src="images/fc.jpg" alt="Kitten scratching post">
+        </div>
+    </div>
+
+    <br><br><br>
+    
+    <footer>
+        <p>"पंढरपूरची वारी म्हणजे भक्तीची पराकाष्ठा, भावनेची अमृतधारा!"</p>
+        <p>"The Wari of Pandharpur is the pinnacle of devotion, a divine stream of emotion!"</p>
+        <br><br>
+        <p>© 2025 Wari Bandhu | Designed & Developed by <strong>Aarju Mahendra Pawara</strong>
+    </footer>
+
+
+    <script>
+    let navInMarathi = true;
+    
+    function toggleNavbarLang() {
+        const links = document.querySelectorAll("#navbar a");
+        links.forEach(link => {
+            const marathi = link.getAttribute("data-marathi");
+            const english = link.getAttribute("data-english");
+            link.textContent = navInMarathi ? english : marathi;
+        });
+        navInMarathi = !navInMarathi;
+     }
+     </script>
+
+
+    <!-- Language Toggle
+    <div style="margin-top: 40px;">
+        <label for="lang-toggle">
+            <input type="checkbox" id="lang-toggle" />
+            <strong>Show in English</strong>
+        </label>
+    </div>
+
+    <div class="navbar">
+        <ul>
+            <li class="marathi">पालखीचे वेळापत्रक</li>
+            <li class="marathi">पालखीची माहिती</li>
+            <li class="marathi">संतवाणी</li>
+
+            <li class="english">Palkhi Timetable</li>
+            <li class="english">Palkhi Information</li>
+            <li class="english">Santwanis</li>
+        </ul>
+    </div>
+ -->
+
+</body>
+</html>

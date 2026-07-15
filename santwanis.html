@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>संतवाणी</title>
+    <link rel="stylesheet" href="santwanis.css">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <br><br>
+    <header>
+    <div class="logo-title">
+      <h1>विठ्ठल भक्त संत वाणी</h1>
+    </div>
+
+    <nav>
+      <a href="index.html">वारी बंधू</a>
+      <a href="info.html">वारी</a>
+    </nav>
+    <button class="lang-toggle">🌐 English</button>
+    </header>
+
+    <section class="hero">
+        <h2>"विठ्ठल भक्तीचे सच्चे मार्गदर्शक — संत!"</h2>
+        <p>वारकरी परंपरेतील संतांनी विठ्ठलाच्या भक्तीतून अमूल्य संतवाणी रचली. त्यांच्या अभंग, ओवी आणि भक्तिगीतेमधून आपल्याला जीवनाचे मार्गदर्शन मिळते.</p>
+        <button class="cta-btn">संतांची माहिती पहा</button>
+
+        <!-- <div class="scroll-hint">
+            <p>खाली स्क्रोल करा</p>
+        </div> -->
+
+    </section>
+
+    <section class="flashcards">
+    <!-- Sant 1 -->
+    <div class="card">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="images/Tukaram maharaj.jpg" alt="संत तुकाराम">
+          <h3>संत तुकाराम</h3>
+        </div>
+        <div class="card-back">
+          <p>"देहाच्या डोळा पाहू नये देवा! <br> आत्मदृश्टी भाव पाहिजेतो"</p>
+          <p>Translation: "Do not see with physical eyes,<br>
+             God seeks inner devotion."</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sant 2 -->
+    <div class="card">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="images/dyaneshwar.jpg" alt="संत ज्ञानेश्वर">
+          <h3>संत ज्ञानेश्वर</h3>
+        </div>
+        <div class="card-back">
+          <p>"अवघा रंग एक झाला<br>
+          विठ्ठल पाहता लोचनी"</p>
+          <p>Translation: "The entire world has become one with joy <br> When I saw Vitthal with my eyes!
+
+"</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Female Sant 1 -->
+    <div class="card">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="images/muktabai.jpg" alt="संत मुक्ताबाई">
+          <h3>संत मुक्ताबाई</h3>
+        </div>
+        <div class="card-back">
+          <p>"नाम घेतले विठोबाचे <br> तरी हरपते दु:खाचे स्मरण"</p>
+          <p>Translation: "Just by chanting Vitthal’s name, <br>Even the memory of sorrow disappears."</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sant 4 -->
+    <div class="card">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="images/namdev.jpg" alt="संत नामदेव">
+          <h3>संत नामदेव</h3>
+        </div>
+        <div class="card-back">
+          <p>"विठोबा माझा सांवळा सुंदर, नयनात रूप ध्यानात अंतर"</p>
+          <p>Translation: "Vitthoba, my dark beautiful one, appears in eyes and dwells in heart."</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Female Sant 2 -->
+    <div class="card">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="images/jannabai.jpg" alt="संत जनाबाई ">
+          <h3>संत जनाबाई </h3>
+        </div>
+        <div class="card-back">
+          <p>"पंढरपूर नगरी सुंदर <br> तेथे उभा विठोबा पांडुरंग <br> बघताच हरपते मी<br> माझं मन, माझं अंग!"</p>
+          <p>Translation: "Pandharpur is a beautiful city,<br> There stands Vitthoba, Lord Pandurang.<br>The moment I see Him,<br>I lose myself – my mind and my body!"</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sant 6 -->
+    <div class="card">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="images/eknath.jpg" alt="संत एकनाथ">
+          <h3>संत एकनाथ</h3>
+        </div>
+        <div class="card-back">
+          <p>"सर्वां भावे करावी सेवा,<br> हेच माझे विठोबाचं देवा"</p>
+          <p>Translation: "Serve all with love, that is my service to Vitthal."</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <br><br><br>
+
+  <script>
+    document.getElementById('translateBtn').addEventListener('click', () => {
+      document.body.classList.toggle('translated');
+    });
+  </script>
+
+    <section class="message-section">
+        <div class="message-box" id="messageBox">
+            "तू चालत ये, मी धावून येतो!" — विठ्ठल
+        </div>
+        <button class="message-btn" onclick="nextMessage()">पुढील संदेश</button>
+    </section>
+
+    <br><br>
+    <script>
+    const messages = [
+        '\"तू चालत ये, मी धावून येतो!\" — विठ्ठल',
+        '\"माझ्या नावातच तुझं रक्षण आहे.\" — विठोबा',
+        '\"मनापासून हाका मार, मी हाकेच्या अंतरावर आहे.\" — पांडुरंग'
+    ];
+    let msgIndex = 0;
+
+    function nextMessage() {
+        msgIndex = (msgIndex + 1) % messages.length;
+        document.getElementById("messageBox").style.opacity = 0;
+        setTimeout(() => {
+            document.getElementById("messageBox").textContent = messages[msgIndex];
+            document.getElementById("messageBox").style.opacity = 1;
+        }, 300);
+    }
+    
+    </script>
+
+    <br><br><br>
+
+  <section class="saint-info-section">
+  <h2>संतांची थोडक्यात माहिती</h2>
+  <div class="saint-info-grid">
+    
+    <div class="saint-info-card">
+      <h3>संत तुकाराम</h3>
+      <p>
+        <span class="label">गाव:</span> देहू, पुणे <br>
+        <span class="label">कालावधी:</span> इ.स. १६०८ – १६४९ <br>
+        <span class="label">कार्य:</span> वारकरी संप्रदायाचे महान संत व अभंगकार <br>
+        <span class="label">विशेषता:</span> विठोबावर अपार भक्ती, तुकाराम गाथा, समाजसुधारक <br>
+        <span class="label">संदेश:</span> भक्ती हीच खरी साधना – जात, धर्म, वर्ण यापलीकडे जाऊन ईश्वरप्रेम
+      </p>
+      <!-- <a href="https://en.wikipedia.org/wiki/Tukaram" class="read-more">अधिक वाचा</a> -->
+    </div>
+
+    <div class="saint-info-card">
+      <h3>संत ज्ञानेश्वर</h3>
+      <p>
+        <span class="label">गाव:</span> आपेगाव / आलंदी, महाराष्ट्र <br>
+        <span class="label">कालावधी:</span> इ.स. १२७५ – १२९६ <br>
+        <span class="label">कार्य:</span> भक्ती संप्रदायाचे अग्रगण्य संत व तत्वज्ञ <br>
+        <span class="label">विशेषता:</span> ज्ञानेश्वरी ग्रंथ, ओवीबद्ध ज्ञान, योगमार्गाचे अनुयायी <br>
+        <span class="label">संदेश:</span> "अम्ही जातो आमुच्या गावा" – आत्मसाक्षात्कार आणि विश्वकल्याण
+      </p>
+    </div>
+
+    <div class="saint-info-card">
+      <h3>संत मुक्ताबाई</h3>
+      <p>
+        <span class="label">गाव:</span> आपेगाव / निळवंडे, महाराष्ट्र <br>
+        <span class="label">कालावधी:</span> इ.स. १२७९ – १२९७ <br>
+        <span class="label">कार्य:</span> तत्त्वज्ञानी संत व संत ज्ञानेश्वरांची बहीण <br>
+        <span class="label">विशेषता:</span> करुणा, तत्त्वज्ञान व निर्भय संतवाणी <br>
+        <span class="label">संदेश:</span> जीवनातील दुःख सहन करतही आत्मज्ञान व भक्तीचा मार्ग पत्करला
+      </p>
+    </div>
+
+    <div class="saint-info-card">
+      <h3>संत नामदेव</h3>
+      <p>
+        <span class="label">गाव:</span> नरसी (हिंगोली), महाराष्ट्र <br>
+        <span class="label">कालावधी:</span> इ.स. १२७० – १३५० <br>
+        <span class="label">कार्य:</span> विठोबाच्या भक्तीत लीन, कीर्तनकार, अभंगकार <br>
+        <span class="label">विशेषता:</span> विठोबाशी थेट संवाद करणारे भक्त, सामाजिक समतेचे समर्थक <br>
+        <span class="label">संदेश:</span> विठोबाच्या नामातच सर्व दुःखांचा विसर!
+      </p>
+    </div>
+
+    <div class="saint-info-card">
+      <h3>संत जनाबाई</h3>
+      <p>
+        <span class="label">गाव:</span> गंगाखेड, परभणी जिल्हा, महाराष्ट्र <br>
+        <span class="label">कालावधी:</span> इ.स. १२७० – १३५० (सुमारे) <br>
+        <span class="label">कार्य:</span> संत नामदेवांच्या सेविका व विठोबावर निष्ठावान भक्त <br>
+        <span class="label">विशेषता:</span> घरकाम करत करत विठोबाच्या भक्तीत गुंतलेली संतवाणी <br>
+        <span class="label">संदेश:</span> भक्ती ही कामातही असते – विठोबा माझा सखा, स्वामी आणि जीवात्मा!
+      </p>
+    </div>
+
+    <div class="saint-info-card">
+      <h3>संत एकनाथ</h3>
+      <p>
+        <span class="label">गाव:</span> पैठण, महाराष्ट्र <br>
+        <span class="label">कालावधी:</span> इ.स. १५३३ – १५९९ <br>
+        <span class="label">कार्य:</span> भागवत धर्माचे प्रचारक, समाजप्रबोधन करणारे संत <br>
+        <span class="label">विशेषता:</span> एकनाथी भागवत, रुख्मिणीस्वयंवर, समतेचा संदेश <br>
+        <span class="label">संदेश:</span> "सर्व जीवांचे देव एकच" – मानवतेचा महापाठ
+      </p>
+    </div>
+
+
+  </div>
+  </section>
+
+
+    <br><br><br><br>
+    <footer>
+        <p>"पंढरपूरची वारी म्हणजे भक्तीची पराकाष्ठा, भावनेची अमृतधारा!"</p>
+        <p>"The Wari of Pandharpur is the pinnacle of devotion, a divine stream of emotion!"</p>
+        <br><br>
+        <p>© 2025 Wari Bandhu | Designed & Developed by <strong>Aarju Mahendra Pawara</strong>
+    </footer>
+    
+    <br><br>
+</body>
+</html>
